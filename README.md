@@ -1,4 +1,7 @@
 # project5_pbi
+# project file(pbix): https://drive.google.com/file/d/1l9nQN2bnCOEsIElRRcb17BaussLu3CLO/view?usp=sharing
+
+
 🎨 Asian Paints: Executive Business Intelligence & Analytics Dashboard
 ​Transforming raw sales, regional, product, and dealer data into vibrant, actionable strategic insights.
 ​📖 Project Overview
